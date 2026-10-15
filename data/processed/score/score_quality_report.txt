@@ -1,0 +1,4 @@
+Own-goal rule: Own Goal For
+Matches requested: 525 | failed: 0
+Goal events: {'shot': 1775, 'own_goal': 55}
+Final-score mismatches vs official: 0

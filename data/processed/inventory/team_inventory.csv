@@ -1,0 +1,923 @@
+competition_id,season_id,competition_name,season_name,team_id,team_name,n_matches
+9,27,1. Bundesliga,2015/2016,904,Bayer Leverkusen,34
+9,27,1. Bundesliga,2015/2016,169,Bayern Munich,2
+9,27,1. Bundesliga,2015/2016,171,Hamburger SV,2
+9,27,1. Bundesliga,2015/2016,172,Augsburg,2
+9,27,1. Bundesliga,2015/2016,173,Hertha Berlin,2
+9,27,1. Bundesliga,2015/2016,174,VfB Stuttgart,2
+9,27,1. Bundesliga,2015/2016,175,Hoffenheim,2
+9,27,1. Bundesliga,2015/2016,176,Werder Bremen,2
+9,27,1. Bundesliga,2015/2016,177,FSV Mainz 05,2
+9,27,1. Bundesliga,2015/2016,178,Hannover 96,2
+9,27,1. Bundesliga,2015/2016,179,Wolfsburg,2
+9,27,1. Bundesliga,2015/2016,180,Borussia Dortmund,2
+9,27,1. Bundesliga,2015/2016,181,Schalke 04,2
+9,27,1. Bundesliga,2015/2016,184,Eintracht Frankfurt,2
+9,27,1. Bundesliga,2015/2016,185,Borussia Mönchengladbach,2
+9,27,1. Bundesliga,2015/2016,186,FC Köln,2
+9,27,1. Bundesliga,2015/2016,189,Ingolstadt,2
+9,27,1. Bundesliga,2015/2016,872,Darmstadt 98,2
+9,281,1. Bundesliga,2023/2024,904,Bayer Leverkusen,34
+9,281,1. Bundesliga,2023/2024,169,Bayern Munich,2
+9,281,1. Bundesliga,2023/2024,172,Augsburg,2
+9,281,1. Bundesliga,2023/2024,174,VfB Stuttgart,2
+9,281,1. Bundesliga,2023/2024,175,Hoffenheim,2
+9,281,1. Bundesliga,2023/2024,176,Werder Bremen,2
+9,281,1. Bundesliga,2023/2024,177,FSV Mainz 05,2
+9,281,1. Bundesliga,2023/2024,179,Wolfsburg,2
+9,281,1. Bundesliga,2023/2024,180,Borussia Dortmund,2
+9,281,1. Bundesliga,2023/2024,182,RB Leipzig,2
+9,281,1. Bundesliga,2023/2024,183,Freiburg,2
+9,281,1. Bundesliga,2023/2024,184,Eintracht Frankfurt,2
+9,281,1. Bundesliga,2023/2024,185,Borussia Mönchengladbach,2
+9,281,1. Bundesliga,2023/2024,186,FC Köln,2
+9,281,1. Bundesliga,2023/2024,190,Union Berlin,2
+9,281,1. Bundesliga,2023/2024,201,FC Heidenheim,2
+9,281,1. Bundesliga,2023/2024,868,Bochum,2
+9,281,1. Bundesliga,2023/2024,872,Darmstadt 98,2
+1267,107,African Cup of Nations,2023,775,Nigeria,7
+1267,107,African Cup of Nations,2023,3374,Côte d'Ivoire,7
+1267,107,African Cup of Nations,2023,4881,Congo DR,7
+1267,107,African Cup of Nations,2023,4976,South Africa,7
+1267,107,African Cup of Nations,2023,4892,Guinea,5
+1267,107,African Cup of Nations,2023,4901,Angola,5
+1267,107,African Cup of Nations,2023,4924,Cape Verde Islands,5
+1267,107,African Cup of Nations,2023,4930,Mali,5
+1267,107,African Cup of Nations,2023,774,Egypt,4
+1267,107,African Cup of Nations,2023,787,Senegal,4
+1267,107,African Cup of Nations,2023,788,Morocco,4
+1267,107,African Cup of Nations,2023,2722,Cameroon,4
+1267,107,African Cup of Nations,2023,4921,Burkina Faso,4
+1267,107,African Cup of Nations,2023,4932,Mauritania,4
+1267,107,African Cup of Nations,2023,4980,Namibia,4
+1267,107,African Cup of Nations,2023,4992,Equatorial Guinea,4
+1267,107,African Cup of Nations,2023,777,Tunisia,3
+1267,107,African Cup of Nations,2023,4885,Ghana,3
+1267,107,African Cup of Nations,2023,4894,Guinea-Bissau,3
+1267,107,African Cup of Nations,2023,4898,Algeria,3
+1267,107,African Cup of Nations,2023,4934,Gambia,3
+1267,107,African Cup of Nations,2023,4953,Tanzania,3
+1267,107,African Cup of Nations,2023,4963,Zambia,3
+1267,107,African Cup of Nations,2023,4978,Mozambique,3
+16,276,Champions League,1970/1971,806,Ajax,1
+16,276,Champions League,1970/1971,952,Panathinaikos,1
+16,71,Champions League,1971/1972,238,Inter Milan,1
+16,71,Champions League,1971/1972,806,Ajax,1
+16,277,Champions League,1972/1973,224,Juventus,1
+16,277,Champions League,1972/1973,806,Ajax,1
+16,76,Champions League,1999/2000,39,Manchester United,1
+16,76,Champions League,1999/2000,239,Fiorentina,1
+16,44,Champions League,2003/2004,129,AS Monaco,1
+16,44,Champions League,2003/2004,256,FC Porto,1
+16,37,Champions League,2004/2005,24,Liverpool,1
+16,37,Champions League,2004/2005,243,AC Milan,1
+16,39,Champions League,2006/2007,24,Liverpool,1
+16,39,Champions League,2006/2007,243,AC Milan,1
+16,41,Champions League,2008/2009,39,Manchester United,1
+16,41,Champions League,2008/2009,217,Barcelona,1
+16,21,Champions League,2009/2010,169,Bayern Munich,1
+16,21,Champions League,2009/2010,238,Inter Milan,1
+16,22,Champions League,2010/2011,39,Manchester United,1
+16,22,Champions League,2010/2011,217,Barcelona,1
+16,23,Champions League,2011/2012,33,Chelsea,1
+16,23,Champions League,2011/2012,169,Bayern Munich,1
+16,24,Champions League,2012/2013,169,Bayern Munich,1
+16,24,Champions League,2012/2013,180,Borussia Dortmund,1
+16,25,Champions League,2013/2014,212,Atlético Madrid,1
+16,25,Champions League,2013/2014,220,Real Madrid,1
+16,26,Champions League,2014/2015,217,Barcelona,1
+16,26,Champions League,2014/2015,224,Juventus,1
+16,27,Champions League,2015/2016,212,Atlético Madrid,1
+16,27,Champions League,2015/2016,220,Real Madrid,1
+16,2,Champions League,2016/2017,220,Real Madrid,1
+16,2,Champions League,2016/2017,224,Juventus,1
+16,1,Champions League,2017/2018,24,Liverpool,1
+16,1,Champions League,2017/2018,220,Real Madrid,1
+16,4,Champions League,2018/2019,24,Liverpool,1
+16,4,Champions League,2018/2019,38,Tottenham Hotspur,1
+223,282,Copa America,2024,769,Colombia,6
+223,282,Copa America,2024,779,Argentina,6
+223,282,Copa America,2024,783,Uruguay,6
+223,282,Copa America,2024,1833,Canada,6
+223,282,Copa America,2024,781,Brazil,4
+223,282,Copa America,2024,798,Panama,4
+223,282,Copa America,2024,3563,Venezuela,4
+223,282,Copa America,2024,3565,Ecuador,4
+223,282,Copa America,2024,784,Peru,3
+223,282,Copa America,2024,794,Mexico,3
+223,282,Copa America,2024,795,Costa Rica,3
+223,282,Copa America,2024,1839,United States,3
+223,282,Copa America,2024,2305,Jamaica,3
+223,282,Copa America,2024,3562,Chile,3
+223,282,Copa America,2024,3564,Bolivia,3
+223,282,Copa America,2024,3567,Paraguay,3
+87,279,Copa del Rey,1977/1978,208,Las Palmas,1
+87,279,Copa del Rey,1977/1978,217,Barcelona,1
+87,268,Copa del Rey,1982/1983,217,Barcelona,1
+87,268,Copa del Rey,1982/1983,220,Real Madrid,1
+87,84,Copa del Rey,1983/1984,215,Athletic Club,1
+87,84,Copa del Rey,1983/1984,217,Barcelona,1
+37,4,FA Women's Super League,2018/2019,746,Manchester City WFC,20
+37,4,FA Women's Super League,2018/2019,968,Arsenal WFC,20
+37,4,FA Women's Super League,2018/2019,972,West Ham United LFC,20
+37,4,FA Women's Super League,2018/2019,973,Bristol City WFC,20
+37,4,FA Women's Super League,2018/2019,974,Reading WFC,20
+37,4,FA Women's Super League,2018/2019,965,Brighton & Hove Albion WFC,19
+37,4,FA Women's Super League,2018/2019,966,Liverpool WFC,19
+37,4,FA Women's Super League,2018/2019,967,Everton LFC,19
+37,4,FA Women's Super League,2018/2019,969,Birmingham City WFC,19
+37,4,FA Women's Super League,2018/2019,970,Yeovil Town LFC,19
+37,4,FA Women's Super League,2018/2019,971,Chelsea FCW,19
+37,42,FA Women's Super League,2019/2020,746,Manchester City WFC,16
+37,42,FA Women's Super League,2019/2020,965,Brighton & Hove Albion WFC,16
+37,42,FA Women's Super League,2019/2020,749,Tottenham Hotspur Women,15
+37,42,FA Women's Super League,2019/2020,968,Arsenal WFC,15
+37,42,FA Women's Super League,2019/2020,971,Chelsea FCW,15
+37,42,FA Women's Super League,2019/2020,966,Liverpool WFC,14
+37,42,FA Women's Super League,2019/2020,967,Everton LFC,14
+37,42,FA Women's Super League,2019/2020,972,West Ham United LFC,14
+37,42,FA Women's Super League,2019/2020,973,Bristol City WFC,14
+37,42,FA Women's Super League,2019/2020,974,Reading WFC,14
+37,42,FA Women's Super League,2019/2020,1475,Manchester United W,14
+37,42,FA Women's Super League,2019/2020,969,Birmingham City WFC,13
+37,90,FA Women's Super League,2020/2021,746,Manchester City WFC,22
+37,90,FA Women's Super League,2020/2021,965,Brighton & Hove Albion WFC,22
+37,90,FA Women's Super League,2020/2021,967,Everton LFC,22
+37,90,FA Women's Super League,2020/2021,968,Arsenal WFC,22
+37,90,FA Women's Super League,2020/2021,971,Chelsea FCW,22
+37,90,FA Women's Super League,2020/2021,972,West Ham United LFC,22
+37,90,FA Women's Super League,2020/2021,973,Bristol City WFC,22
+37,90,FA Women's Super League,2020/2021,974,Reading WFC,22
+37,90,FA Women's Super League,2020/2021,1475,Manchester United W,22
+37,90,FA Women's Super League,2020/2021,2647,Aston Villa W,22
+37,90,FA Women's Super League,2020/2021,749,Tottenham Hotspur Women,21
+37,90,FA Women's Super League,2020/2021,969,Birmingham City WFC,21
+37,281,FA Women's Super League,2023/2024,746,Manchester City WFC,22
+37,281,FA Women's Super League,2023/2024,749,Tottenham Hotspur Women,22
+37,281,FA Women's Super League,2023/2024,965,Brighton & Hove Albion WFC,22
+37,281,FA Women's Super League,2023/2024,966,Liverpool WFC,22
+37,281,FA Women's Super League,2023/2024,967,Everton LFC,22
+37,281,FA Women's Super League,2023/2024,968,Arsenal WFC,22
+37,281,FA Women's Super League,2023/2024,971,Chelsea FCW,22
+37,281,FA Women's Super League,2023/2024,972,West Ham United LFC,22
+37,281,FA Women's Super League,2023/2024,973,Bristol City WFC,22
+37,281,FA Women's Super League,2023/2024,1475,Manchester United W,22
+37,281,FA Women's Super League,2023/2024,2647,Aston Villa W,22
+37,281,FA Women's Super League,2023/2024,2652,Leicester City WFC,22
+1470,274,FIFA U20 World Cup,1979,9763,Argentina U20,1
+1470,274,FIFA U20 World Cup,1979,17403,Soviet Union U20,1
+43,269,FIFA World Cup,1958,781,Brazil,2
+43,269,FIFA World Cup,1958,771,France,1
+43,269,FIFA World Cup,1958,790,Sweden,1
+43,270,FIFA World Cup,1962,781,Brazil,1
+43,270,FIFA World Cup,1962,794,Mexico,1
+43,272,FIFA World Cup,1970,781,Brazil,6
+43,272,FIFA World Cup,1970,768,England,1
+43,272,FIFA World Cup,1970,783,Uruguay,1
+43,272,FIFA World Cup,1970,784,Peru,1
+43,272,FIFA World Cup,1970,905,Romania,1
+43,272,FIFA World Cup,1970,914,Italy,1
+43,272,FIFA World Cup,1970,17469,Czechoslovakia,1
+43,51,FIFA World Cup,1974,941,Netherlands,5
+43,51,FIFA World Cup,1974,770,Germany,2
+43,51,FIFA World Cup,1974,2721,German DR,2
+43,51,FIFA World Cup,1974,779,Argentina,1
+43,51,FIFA World Cup,1974,781,Brazil,1
+43,51,FIFA World Cup,1974,790,Sweden,1
+43,54,FIFA World Cup,1986,779,Argentina,3
+43,54,FIFA World Cup,1986,768,England,1
+43,54,FIFA World Cup,1986,770,Germany,1
+43,54,FIFA World Cup,1986,782,Belgium,1
+43,55,FIFA World Cup,1990,779,Argentina,1
+43,55,FIFA World Cup,1990,781,Brazil,1
+43,3,FIFA World Cup,2018,768,England,7
+43,3,FIFA World Cup,2018,771,France,7
+43,3,FIFA World Cup,2018,782,Belgium,7
+43,3,FIFA World Cup,2018,785,Croatia,7
+43,3,FIFA World Cup,2018,781,Brazil,5
+43,3,FIFA World Cup,2018,783,Uruguay,5
+43,3,FIFA World Cup,2018,790,Sweden,5
+43,3,FIFA World Cup,2018,796,Russia,5
+43,3,FIFA World Cup,2018,769,Colombia,4
+43,3,FIFA World Cup,2018,772,Spain,4
+43,3,FIFA World Cup,2018,773,Switzerland,4
+43,3,FIFA World Cup,2018,776,Denmark,4
+43,3,FIFA World Cup,2018,778,Japan,4
+43,3,FIFA World Cup,2018,779,Argentina,4
+43,3,FIFA World Cup,2018,780,Portugal,4
+43,3,FIFA World Cup,2018,794,Mexico,4
+43,3,FIFA World Cup,2018,770,Germany,3
+43,3,FIFA World Cup,2018,774,Egypt,3
+43,3,FIFA World Cup,2018,775,Nigeria,3
+43,3,FIFA World Cup,2018,777,Tunisia,3
+43,3,FIFA World Cup,2018,784,Peru,3
+43,3,FIFA World Cup,2018,786,Serbia,3
+43,3,FIFA World Cup,2018,787,Senegal,3
+43,3,FIFA World Cup,2018,788,Morocco,3
+43,3,FIFA World Cup,2018,789,Poland,3
+43,3,FIFA World Cup,2018,791,South Korea,3
+43,3,FIFA World Cup,2018,792,Australia,3
+43,3,FIFA World Cup,2018,793,Iceland,3
+43,3,FIFA World Cup,2018,795,Costa Rica,3
+43,3,FIFA World Cup,2018,797,Iran,3
+43,3,FIFA World Cup,2018,798,Panama,3
+43,3,FIFA World Cup,2018,799,Saudi Arabia,3
+43,106,FIFA World Cup,2022,771,France,7
+43,106,FIFA World Cup,2022,779,Argentina,7
+43,106,FIFA World Cup,2022,785,Croatia,7
+43,106,FIFA World Cup,2022,788,Morocco,7
+43,106,FIFA World Cup,2022,768,England,5
+43,106,FIFA World Cup,2022,780,Portugal,5
+43,106,FIFA World Cup,2022,781,Brazil,5
+43,106,FIFA World Cup,2022,941,Netherlands,5
+43,106,FIFA World Cup,2022,772,Spain,4
+43,106,FIFA World Cup,2022,773,Switzerland,4
+43,106,FIFA World Cup,2022,778,Japan,4
+43,106,FIFA World Cup,2022,787,Senegal,4
+43,106,FIFA World Cup,2022,789,Poland,4
+43,106,FIFA World Cup,2022,791,South Korea,4
+43,106,FIFA World Cup,2022,792,Australia,4
+43,106,FIFA World Cup,2022,1839,United States,4
+43,106,FIFA World Cup,2022,770,Germany,3
+43,106,FIFA World Cup,2022,776,Denmark,3
+43,106,FIFA World Cup,2022,777,Tunisia,3
+43,106,FIFA World Cup,2022,782,Belgium,3
+43,106,FIFA World Cup,2022,783,Uruguay,3
+43,106,FIFA World Cup,2022,786,Serbia,3
+43,106,FIFA World Cup,2022,794,Mexico,3
+43,106,FIFA World Cup,2022,795,Costa Rica,3
+43,106,FIFA World Cup,2022,797,Iran,3
+43,106,FIFA World Cup,2022,799,Saudi Arabia,3
+43,106,FIFA World Cup,2022,907,Wales,3
+43,106,FIFA World Cup,2022,1833,Canada,3
+43,106,FIFA World Cup,2022,2722,Cameroon,3
+43,106,FIFA World Cup,2022,3565,Ecuador,3
+43,106,FIFA World Cup,2022,3566,Qatar,3
+43,106,FIFA World Cup,2022,4885,Ghana,3
+135,281,Frauen Bundesliga,2023/2024,924,Duisburg WFC,22
+135,281,Frauen Bundesliga,2023/2024,929,VfL Wolfsburg WFC,22
+135,281,Frauen Bundesliga,2023/2024,1069,Bayern München W,22
+135,281,Frauen Bundesliga,2023/2024,3164,SGS Essen 19/68,22
+135,281,Frauen Bundesliga,2023/2024,3165,SC Freiburg,22
+135,281,Frauen Bundesliga,2023/2024,3166,TSV Bayer 04 Leverkusen,22
+135,281,Frauen Bundesliga,2023/2024,3168,SV Werder Bremen,22
+135,281,Frauen Bundesliga,2023/2024,3169,Hoffenheim W,22
+135,281,Frauen Bundesliga,2023/2024,3170,Eintracht Frankfurt W,22
+135,281,Frauen Bundesliga,2023/2024,6602,Köln,22
+135,281,Frauen Bundesliga,2023/2024,19106,Nürnberg W,22
+135,281,Frauen Bundesliga,2023/2024,19107,RB Leipzig W,22
+1238,108,Indian Super league,2021/2022,7283,Kerala Blasters,23
+1238,108,Indian Super league,2021/2022,7289,SC Delhi,23
+1238,108,Indian Super league,2021/2022,2021,Jamshedpur,22
+1238,108,Indian Super league,2021/2022,7282,Mohun Bagan Super Giant,22
+1238,108,Indian Super league,2021/2022,7284,Bengaluru,20
+1238,108,Indian Super league,2021/2022,7285,NorthEast United,20
+1238,108,Indian Super league,2021/2022,7286,East Bengal,20
+1238,108,Indian Super league,2021/2022,7287,Mumbai City,20
+1238,108,Indian Super league,2021/2022,7288,Goa,20
+1238,108,Indian Super league,2021/2022,7290,Chennaiyin,20
+1238,108,Indian Super league,2021/2022,7291,Odisha,20
+11,278,La Liga,1973/1974,217,Barcelona,1
+11,278,La Liga,1973/1974,220,Real Madrid,1
+11,37,La Liga,2004/2005,217,Barcelona,7
+11,37,La Liga,2004/2005,608,Albacete,2
+11,37,La Liga,2004/2005,214,Espanyol,1
+11,37,La Liga,2004/2005,216,Getafe,1
+11,37,La Liga,2004/2005,221,Levante UD,1
+11,37,La Liga,2004/2005,223,Málaga,1
+11,37,La Liga,2004/2005,422,Osasuna,1
+11,38,La Liga,2005/2006,217,Barcelona,17
+11,38,La Liga,2005/2006,395,Real Zaragoza,2
+11,38,La Liga,2005/2006,206,Deportivo Alavés,1
+11,38,La Liga,2005/2006,209,Celta Vigo,1
+11,38,La Liga,2005/2006,212,Atlético Madrid,1
+11,38,La Liga,2005/2006,213,Sevilla,1
+11,38,La Liga,2005/2006,214,Espanyol,1
+11,38,La Liga,2005/2006,215,Athletic Club,1
+11,38,La Liga,2005/2006,216,Getafe,1
+11,38,La Liga,2005/2006,218,Real Betis,1
+11,38,La Liga,2005/2006,220,Real Madrid,1
+11,38,La Liga,2005/2006,222,Villarreal,1
+11,38,La Liga,2005/2006,223,Málaga,1
+11,38,La Liga,2005/2006,422,Osasuna,1
+11,38,La Liga,2005/2006,552,Cádiz,1
+11,38,La Liga,2005/2006,1043,Mallorca,1
+11,38,La Liga,2005/2006,1217,Racing Santander,1
+11,39,La Liga,2006/2007,217,Barcelona,26
+11,39,La Liga,2006/2007,207,Valencia,2
+11,39,La Liga,2006/2007,213,Sevilla,2
+11,39,La Liga,2006/2007,215,Athletic Club,2
+11,39,La Liga,2006/2007,219,RC Deportivo La Coruña,2
+11,39,La Liga,2006/2007,220,Real Madrid,2
+11,39,La Liga,2006/2007,395,Real Zaragoza,2
+11,39,La Liga,2006/2007,1217,Racing Santander,2
+11,39,La Liga,2006/2007,209,Celta Vigo,1
+11,39,La Liga,2006/2007,210,Real Sociedad,1
+11,39,La Liga,2006/2007,212,Atlético Madrid,1
+11,39,La Liga,2006/2007,214,Espanyol,1
+11,39,La Liga,2006/2007,216,Getafe,1
+11,39,La Liga,2006/2007,218,Real Betis,1
+11,39,La Liga,2006/2007,221,Levante UD,1
+11,39,La Liga,2006/2007,222,Villarreal,1
+11,39,La Liga,2006/2007,422,Osasuna,1
+11,39,La Liga,2006/2007,1036,Gimnàstic Tarragona,1
+11,39,La Liga,2006/2007,1043,Mallorca,1
+11,39,La Liga,2006/2007,1220,Recreativo Huelva,1
+11,40,La Liga,2007/2008,217,Barcelona,27
+11,40,La Liga,2007/2008,207,Valencia,2
+11,40,La Liga,2007/2008,212,Atlético Madrid,2
+11,40,La Liga,2007/2008,213,Sevilla,2
+11,40,La Liga,2007/2008,214,Espanyol,2
+11,40,La Liga,2007/2008,215,Athletic Club,2
+11,40,La Liga,2007/2008,221,Levante UD,2
+11,40,La Liga,2007/2008,1217,Racing Santander,2
+11,40,La Liga,2007/2008,1220,Recreativo Huelva,2
+11,40,La Liga,2007/2008,216,Getafe,1
+11,40,La Liga,2007/2008,218,Real Betis,1
+11,40,La Liga,2007/2008,219,RC Deportivo La Coruña,1
+11,40,La Liga,2007/2008,220,Real Madrid,1
+11,40,La Liga,2007/2008,222,Villarreal,1
+11,40,La Liga,2007/2008,395,Real Zaragoza,1
+11,40,La Liga,2007/2008,403,Almería,1
+11,40,La Liga,2007/2008,422,Osasuna,1
+11,40,La Liga,2007/2008,901,Real Valladolid,1
+11,40,La Liga,2007/2008,1043,Mallorca,1
+11,40,La Liga,2007/2008,1230,Real Murcia CF,1
+11,41,La Liga,2008/2009,217,Barcelona,31
+11,41,La Liga,2008/2009,207,Valencia,2
+11,41,La Liga,2008/2009,212,Atlético Madrid,2
+11,41,La Liga,2008/2009,214,Espanyol,2
+11,41,La Liga,2008/2009,218,Real Betis,2
+11,41,La Liga,2008/2009,220,Real Madrid,2
+11,41,La Liga,2008/2009,222,Villarreal,2
+11,41,La Liga,2008/2009,223,Málaga,2
+11,41,La Liga,2008/2009,403,Almería,2
+11,41,La Liga,2008/2009,444,CD Numancia de Soria,2
+11,41,La Liga,2008/2009,901,Real Valladolid,2
+11,41,La Liga,2008/2009,1041,Sporting Gijón,2
+11,41,La Liga,2008/2009,1217,Racing Santander,2
+11,41,La Liga,2008/2009,1220,Recreativo Huelva,2
+11,41,La Liga,2008/2009,213,Sevilla,1
+11,41,La Liga,2008/2009,215,Athletic Club,1
+11,41,La Liga,2008/2009,216,Getafe,1
+11,41,La Liga,2008/2009,219,RC Deportivo La Coruña,1
+11,41,La Liga,2008/2009,422,Osasuna,1
+11,21,La Liga,2009/2010,217,Barcelona,35
+11,21,La Liga,2009/2010,207,Valencia,2
+11,21,La Liga,2009/2010,212,Atlético Madrid,2
+11,21,La Liga,2009/2010,213,Sevilla,2
+11,21,La Liga,2009/2010,215,Athletic Club,2
+11,21,La Liga,2009/2010,216,Getafe,2
+11,21,La Liga,2009/2010,219,RC Deportivo La Coruña,2
+11,21,La Liga,2009/2010,220,Real Madrid,2
+11,21,La Liga,2009/2010,223,Málaga,2
+11,21,La Liga,2009/2010,395,Real Zaragoza,2
+11,21,La Liga,2009/2010,403,Almería,2
+11,21,La Liga,2009/2010,422,Osasuna,2
+11,21,La Liga,2009/2010,627,Tenerife,2
+11,21,La Liga,2009/2010,901,Real Valladolid,2
+11,21,La Liga,2009/2010,1043,Mallorca,2
+11,21,La Liga,2009/2010,1217,Racing Santander,2
+11,21,La Liga,2009/2010,1219,Xerez,2
+11,21,La Liga,2009/2010,214,Espanyol,1
+11,21,La Liga,2009/2010,222,Villarreal,1
+11,21,La Liga,2009/2010,1041,Sporting Gijón,1
+11,22,La Liga,2010/2011,217,Barcelona,33
+11,22,La Liga,2010/2011,207,Valencia,2
+11,22,La Liga,2010/2011,210,Real Sociedad,2
+11,22,La Liga,2010/2011,212,Atlético Madrid,2
+11,22,La Liga,2010/2011,213,Sevilla,2
+11,22,La Liga,2010/2011,214,Espanyol,2
+11,22,La Liga,2010/2011,216,Getafe,2
+11,22,La Liga,2010/2011,220,Real Madrid,2
+11,22,La Liga,2010/2011,222,Villarreal,2
+11,22,La Liga,2010/2011,395,Real Zaragoza,2
+11,22,La Liga,2010/2011,403,Almería,2
+11,22,La Liga,2010/2011,422,Osasuna,2
+11,22,La Liga,2010/2011,1043,Mallorca,2
+11,22,La Liga,2010/2011,1217,Racing Santander,2
+11,22,La Liga,2010/2011,1218,Hércules,2
+11,22,La Liga,2010/2011,215,Athletic Club,1
+11,22,La Liga,2010/2011,219,RC Deportivo La Coruña,1
+11,22,La Liga,2010/2011,221,Levante UD,1
+11,22,La Liga,2010/2011,223,Málaga,1
+11,22,La Liga,2010/2011,1041,Sporting Gijón,1
+11,23,La Liga,2011/2012,217,Barcelona,37
+11,23,La Liga,2011/2012,207,Valencia,2
+11,23,La Liga,2011/2012,210,Real Sociedad,2
+11,23,La Liga,2011/2012,212,Atlético Madrid,2
+11,23,La Liga,2011/2012,213,Sevilla,2
+11,23,La Liga,2011/2012,214,Espanyol,2
+11,23,La Liga,2011/2012,215,Athletic Club,2
+11,23,La Liga,2011/2012,216,Getafe,2
+11,23,La Liga,2011/2012,218,Real Betis,2
+11,23,La Liga,2011/2012,220,Real Madrid,2
+11,23,La Liga,2011/2012,221,Levante UD,2
+11,23,La Liga,2011/2012,222,Villarreal,2
+11,23,La Liga,2011/2012,223,Málaga,2
+11,23,La Liga,2011/2012,360,Rayo Vallecano,2
+11,23,La Liga,2011/2012,395,Real Zaragoza,2
+11,23,La Liga,2011/2012,422,Osasuna,2
+11,23,La Liga,2011/2012,1043,Mallorca,2
+11,23,La Liga,2011/2012,1049,Granada,2
+11,23,La Liga,2011/2012,1217,Racing Santander,2
+11,23,La Liga,2011/2012,1041,Sporting Gijón,1
+11,24,La Liga,2012/2013,217,Barcelona,32
+11,24,La Liga,2012/2013,207,Valencia,2
+11,24,La Liga,2012/2013,209,Celta Vigo,2
+11,24,La Liga,2012/2013,210,Real Sociedad,2
+11,24,La Liga,2012/2013,212,Atlético Madrid,2
+11,24,La Liga,2012/2013,213,Sevilla,2
+11,24,La Liga,2012/2013,215,Athletic Club,2
+11,24,La Liga,2012/2013,216,Getafe,2
+11,24,La Liga,2012/2013,218,Real Betis,2
+11,24,La Liga,2012/2013,219,RC Deportivo La Coruña,2
+11,24,La Liga,2012/2013,220,Real Madrid,2
+11,24,La Liga,2012/2013,360,Rayo Vallecano,2
+11,24,La Liga,2012/2013,422,Osasuna,2
+11,24,La Liga,2012/2013,1049,Granada,2
+11,24,La Liga,2012/2013,214,Espanyol,1
+11,24,La Liga,2012/2013,221,Levante UD,1
+11,24,La Liga,2012/2013,223,Málaga,1
+11,24,La Liga,2012/2013,395,Real Zaragoza,1
+11,24,La Liga,2012/2013,901,Real Valladolid,1
+11,24,La Liga,2012/2013,1043,Mallorca,1
+11,25,La Liga,2013/2014,217,Barcelona,31
+11,25,La Liga,2013/2014,207,Valencia,2
+11,25,La Liga,2013/2014,209,Celta Vigo,2
+11,25,La Liga,2013/2014,210,Real Sociedad,2
+11,25,La Liga,2013/2014,212,Atlético Madrid,2
+11,25,La Liga,2013/2014,213,Sevilla,2
+11,25,La Liga,2013/2014,214,Espanyol,2
+11,25,La Liga,2013/2014,218,Real Betis,2
+11,25,La Liga,2013/2014,220,Real Madrid,2
+11,25,La Liga,2013/2014,221,Levante UD,2
+11,25,La Liga,2013/2014,360,Rayo Vallecano,2
+11,25,La Liga,2013/2014,403,Almería,2
+11,25,La Liga,2013/2014,422,Osasuna,2
+11,25,La Liga,2013/2014,215,Athletic Club,1
+11,25,La Liga,2013/2014,216,Getafe,1
+11,25,La Liga,2013/2014,222,Villarreal,1
+11,25,La Liga,2013/2014,223,Málaga,1
+11,25,La Liga,2013/2014,901,Real Valladolid,1
+11,25,La Liga,2013/2014,1042,Elche,1
+11,25,La Liga,2013/2014,1049,Granada,1
+11,26,La Liga,2014/2015,217,Barcelona,38
+11,26,La Liga,2014/2015,207,Valencia,2
+11,26,La Liga,2014/2015,209,Celta Vigo,2
+11,26,La Liga,2014/2015,210,Real Sociedad,2
+11,26,La Liga,2014/2015,212,Atlético Madrid,2
+11,26,La Liga,2014/2015,213,Sevilla,2
+11,26,La Liga,2014/2015,214,Espanyol,2
+11,26,La Liga,2014/2015,215,Athletic Club,2
+11,26,La Liga,2014/2015,216,Getafe,2
+11,26,La Liga,2014/2015,219,RC Deportivo La Coruña,2
+11,26,La Liga,2014/2015,220,Real Madrid,2
+11,26,La Liga,2014/2015,221,Levante UD,2
+11,26,La Liga,2014/2015,222,Villarreal,2
+11,26,La Liga,2014/2015,223,Málaga,2
+11,26,La Liga,2014/2015,322,Eibar,2
+11,26,La Liga,2014/2015,360,Rayo Vallecano,2
+11,26,La Liga,2014/2015,373,Córdoba CF,2
+11,26,La Liga,2014/2015,403,Almería,2
+11,26,La Liga,2014/2015,1042,Elche,2
+11,26,La Liga,2014/2015,1049,Granada,2
+11,27,La Liga,2015/2016,207,Valencia,38
+11,27,La Liga,2015/2016,208,Las Palmas,38
+11,27,La Liga,2015/2016,209,Celta Vigo,38
+11,27,La Liga,2015/2016,210,Real Sociedad,38
+11,27,La Liga,2015/2016,212,Atlético Madrid,38
+11,27,La Liga,2015/2016,213,Sevilla,38
+11,27,La Liga,2015/2016,214,Espanyol,38
+11,27,La Liga,2015/2016,215,Athletic Club,38
+11,27,La Liga,2015/2016,216,Getafe,38
+11,27,La Liga,2015/2016,217,Barcelona,38
+11,27,La Liga,2015/2016,218,Real Betis,38
+11,27,La Liga,2015/2016,219,RC Deportivo La Coruña,38
+11,27,La Liga,2015/2016,220,Real Madrid,38
+11,27,La Liga,2015/2016,221,Levante UD,38
+11,27,La Liga,2015/2016,222,Villarreal,38
+11,27,La Liga,2015/2016,223,Málaga,38
+11,27,La Liga,2015/2016,322,Eibar,38
+11,27,La Liga,2015/2016,360,Rayo Vallecano,38
+11,27,La Liga,2015/2016,1041,Sporting Gijón,38
+11,27,La Liga,2015/2016,1049,Granada,38
+11,2,La Liga,2016/2017,217,Barcelona,34
+11,2,La Liga,2016/2017,205,Leganés,2
+11,2,La Liga,2016/2017,206,Deportivo Alavés,2
+11,2,La Liga,2016/2017,207,Valencia,2
+11,2,La Liga,2016/2017,208,Las Palmas,2
+11,2,La Liga,2016/2017,210,Real Sociedad,2
+11,2,La Liga,2016/2017,212,Atlético Madrid,2
+11,2,La Liga,2016/2017,213,Sevilla,2
+11,2,La Liga,2016/2017,214,Espanyol,2
+11,2,La Liga,2016/2017,215,Athletic Club,2
+11,2,La Liga,2016/2017,218,Real Betis,2
+11,2,La Liga,2016/2017,219,RC Deportivo La Coruña,2
+11,2,La Liga,2016/2017,220,Real Madrid,2
+11,2,La Liga,2016/2017,222,Villarreal,2
+11,2,La Liga,2016/2017,322,Eibar,2
+11,2,La Liga,2016/2017,422,Osasuna,2
+11,2,La Liga,2016/2017,209,Celta Vigo,1
+11,2,La Liga,2016/2017,223,Málaga,1
+11,2,La Liga,2016/2017,1041,Sporting Gijón,1
+11,2,La Liga,2016/2017,1049,Granada,1
+11,1,La Liga,2017/2018,217,Barcelona,36
+11,1,La Liga,2017/2018,205,Leganés,2
+11,1,La Liga,2017/2018,206,Deportivo Alavés,2
+11,1,La Liga,2017/2018,207,Valencia,2
+11,1,La Liga,2017/2018,208,Las Palmas,2
+11,1,La Liga,2017/2018,209,Celta Vigo,2
+11,1,La Liga,2017/2018,210,Real Sociedad,2
+11,1,La Liga,2017/2018,211,Girona,2
+11,1,La Liga,2017/2018,212,Atlético Madrid,2
+11,1,La Liga,2017/2018,213,Sevilla,2
+11,1,La Liga,2017/2018,214,Espanyol,2
+11,1,La Liga,2017/2018,215,Athletic Club,2
+11,1,La Liga,2017/2018,216,Getafe,2
+11,1,La Liga,2017/2018,218,Real Betis,2
+11,1,La Liga,2017/2018,219,RC Deportivo La Coruña,2
+11,1,La Liga,2017/2018,220,Real Madrid,2
+11,1,La Liga,2017/2018,222,Villarreal,2
+11,1,La Liga,2017/2018,322,Eibar,2
+11,1,La Liga,2017/2018,221,Levante UD,1
+11,1,La Liga,2017/2018,223,Málaga,1
+11,4,La Liga,2018/2019,217,Barcelona,34
+11,4,La Liga,2018/2019,205,Leganés,2
+11,4,La Liga,2018/2019,206,Deportivo Alavés,2
+11,4,La Liga,2018/2019,207,Valencia,2
+11,4,La Liga,2018/2019,210,Real Sociedad,2
+11,4,La Liga,2018/2019,211,Girona,2
+11,4,La Liga,2018/2019,212,Atlético Madrid,2
+11,4,La Liga,2018/2019,213,Sevilla,2
+11,4,La Liga,2018/2019,214,Espanyol,2
+11,4,La Liga,2018/2019,215,Athletic Club,2
+11,4,La Liga,2018/2019,216,Getafe,2
+11,4,La Liga,2018/2019,218,Real Betis,2
+11,4,La Liga,2018/2019,221,Levante UD,2
+11,4,La Liga,2018/2019,222,Villarreal,2
+11,4,La Liga,2018/2019,322,Eibar,2
+11,4,La Liga,2018/2019,901,Real Valladolid,2
+11,4,La Liga,2018/2019,209,Celta Vigo,1
+11,4,La Liga,2018/2019,220,Real Madrid,1
+11,4,La Liga,2018/2019,360,Rayo Vallecano,1
+11,4,La Liga,2018/2019,902,Huesca,1
+11,42,La Liga,2019/2020,217,Barcelona,33
+11,42,La Liga,2019/2020,205,Leganés,2
+11,42,La Liga,2019/2020,206,Deportivo Alavés,2
+11,42,La Liga,2019/2020,209,Celta Vigo,2
+11,42,La Liga,2019/2020,210,Real Sociedad,2
+11,42,La Liga,2019/2020,212,Atlético Madrid,2
+11,42,La Liga,2019/2020,213,Sevilla,2
+11,42,La Liga,2019/2020,214,Espanyol,2
+11,42,La Liga,2019/2020,220,Real Madrid,2
+11,42,La Liga,2019/2020,221,Levante UD,2
+11,42,La Liga,2019/2020,222,Villarreal,2
+11,42,La Liga,2019/2020,322,Eibar,2
+11,42,La Liga,2019/2020,901,Real Valladolid,2
+11,42,La Liga,2019/2020,1043,Mallorca,2
+11,42,La Liga,2019/2020,1049,Granada,2
+11,42,La Liga,2019/2020,207,Valencia,1
+11,42,La Liga,2019/2020,215,Athletic Club,1
+11,42,La Liga,2019/2020,216,Getafe,1
+11,42,La Liga,2019/2020,218,Real Betis,1
+11,42,La Liga,2019/2020,422,Osasuna,1
+11,90,La Liga,2020/2021,217,Barcelona,35
+11,90,La Liga,2020/2021,206,Deportivo Alavés,2
+11,90,La Liga,2020/2021,207,Valencia,2
+11,90,La Liga,2020/2021,209,Celta Vigo,2
+11,90,La Liga,2020/2021,210,Real Sociedad,2
+11,90,La Liga,2020/2021,212,Atlético Madrid,2
+11,90,La Liga,2020/2021,213,Sevilla,2
+11,90,La Liga,2020/2021,215,Athletic Club,2
+11,90,La Liga,2020/2021,216,Getafe,2
+11,90,La Liga,2020/2021,218,Real Betis,2
+11,90,La Liga,2020/2021,220,Real Madrid,2
+11,90,La Liga,2020/2021,221,Levante UD,2
+11,90,La Liga,2020/2021,222,Villarreal,2
+11,90,La Liga,2020/2021,422,Osasuna,2
+11,90,La Liga,2020/2021,552,Cádiz,2
+11,90,La Liga,2020/2021,901,Real Valladolid,2
+11,90,La Liga,2020/2021,902,Huesca,2
+11,90,La Liga,2020/2021,1049,Granada,2
+11,90,La Liga,2020/2021,1042,Elche,1
+182,281,Liga F,2023/2024,937,Barcelona WFC,30
+182,281,Liga F,2023/2024,1105,Atletico Madrid W,30
+182,281,Liga F,2023/2024,3269,Costa Adeje Tenerife,30
+182,281,Liga F,2023/2024,3270,Athletic Club Bilbao,30
+182,281,Liga F,2023/2024,3272,Real Sociedad de Fútbol,30
+182,281,Liga F,2023/2024,3274,Levante UD Femenino,30
+182,281,Liga F,2023/2024,3275,SD Eibar,30
+182,281,Liga F,2023/2024,3277,Valencia CF,30
+182,281,Liga F,2023/2024,3278,Madrid CFF,30
+182,281,Liga F,2023/2024,3279,Real Betis Balompié,30
+182,281,Liga F,2023/2024,3280,CD Sporting de Huelva,30
+182,281,Liga F,2023/2024,3281,Sevilla FC,30
+182,281,Liga F,2023/2024,3282,Real Madrid CF W,30
+182,281,Liga F,2023/2024,6604,Villarreal,30
+182,281,Liga F,2023/2024,11864,FC Levante Badalona,30
+182,281,Liga F,2023/2024,18938,Granada W,30
+81,275,Liga Profesional,1981,1324,River Plate,1
+81,275,Liga Profesional,1981,1328,Boca Juniors,1
+81,48,Liga Profesional,1997/1998,1324,River Plate,1
+81,48,Liga Profesional,1997/1998,1328,Boca Juniors,1
+7,27,Ligue 1,2015/2016,129,AS Monaco,38
+7,27,Ligue 1,2015/2016,130,Toulouse,38
+7,27,Ligue 1,2015/2016,134,Rennes,38
+7,27,Ligue 1,2015/2016,136,OGC Nice,38
+7,27,Ligue 1,2015/2016,137,Lyon,38
+7,27,Ligue 1,2015/2016,139,Montpellier,38
+7,27,Ligue 1,2015/2016,140,Stade Malherbe Caen,38
+7,27,Ligue 1,2015/2016,142,Guingamp,38
+7,27,Ligue 1,2015/2016,143,Lille,38
+7,27,Ligue 1,2015/2016,144,Nantes,38
+7,27,Ligue 1,2015/2016,145,Angers,38
+7,27,Ligue 1,2015/2016,147,Olympique de Marseille,38
+7,27,Ligue 1,2015/2016,156,Stade de Reims,38
+7,27,Ligue 1,2015/2016,165,Lorient,38
+7,27,Ligue 1,2015/2016,131,Paris Saint-Germain,37
+7,27,Ligue 1,2015/2016,133,Troyes,37
+7,27,Ligue 1,2015/2016,135,Saint-Étienne,37
+7,27,Ligue 1,2015/2016,146,Bordeaux,37
+7,27,Ligue 1,2015/2016,160,Gazélec Ajaccio,37
+7,27,Ligue 1,2015/2016,2736,Bastia,37
+7,108,Ligue 1,2021/2022,131,Paris Saint-Germain,26
+7,108,Ligue 1,2021/2022,134,Rennes,2
+7,108,Ligue 1,2021/2022,135,Saint-Étienne,2
+7,108,Ligue 1,2021/2022,136,OGC Nice,2
+7,108,Ligue 1,2021/2022,143,Lille,2
+7,108,Ligue 1,2021/2022,144,Nantes,2
+7,108,Ligue 1,2021/2022,147,Olympique de Marseille,2
+7,108,Ligue 1,2021/2022,156,Stade de Reims,2
+7,108,Ligue 1,2021/2022,165,Lorient,2
+7,108,Ligue 1,2021/2022,168,Lens,2
+7,108,Ligue 1,2021/2022,129,AS Monaco,1
+7,108,Ligue 1,2021/2022,133,Troyes,1
+7,108,Ligue 1,2021/2022,137,Lyon,1
+7,108,Ligue 1,2021/2022,138,Strasbourg,1
+7,108,Ligue 1,2021/2022,139,Montpellier,1
+7,108,Ligue 1,2021/2022,141,Metz,1
+7,108,Ligue 1,2021/2022,146,Bordeaux,1
+7,108,Ligue 1,2021/2022,152,Clermont Foot,1
+7,235,Ligue 1,2022/2023,131,Paris Saint-Germain,32
+7,235,Ligue 1,2022/2023,130,Toulouse,2
+7,235,Ligue 1,2022/2023,134,Rennes,2
+7,235,Ligue 1,2022/2023,136,OGC Nice,2
+7,235,Ligue 1,2022/2023,137,Lyon,2
+7,235,Ligue 1,2022/2023,139,Montpellier,2
+7,235,Ligue 1,2022/2023,143,Lille,2
+7,235,Ligue 1,2022/2023,144,Nantes,2
+7,235,Ligue 1,2022/2023,145,Angers,2
+7,235,Ligue 1,2022/2023,147,Olympique de Marseille,2
+7,235,Ligue 1,2022/2023,152,Clermont Foot,2
+7,235,Ligue 1,2022/2023,153,Stade Brestois,2
+7,235,Ligue 1,2022/2023,158,AC Ajaccio,2
+7,235,Ligue 1,2022/2023,167,Auxerre,2
+7,235,Ligue 1,2022/2023,129,AS Monaco,1
+7,235,Ligue 1,2022/2023,133,Troyes,1
+7,235,Ligue 1,2022/2023,138,Strasbourg,1
+7,235,Ligue 1,2022/2023,156,Stade de Reims,1
+7,235,Ligue 1,2022/2023,165,Lorient,1
+7,235,Ligue 1,2022/2023,168,Lens,1
+44,107,Major League Soccer,2023,1975,Inter Miami,6
+44,107,Major League Soccer,2023,387,New York Red Bulls,1
+44,107,Major League Soccer,2023,489,Cincinnati,1
+44,107,Major League Soccer,2023,575,Toronto FC,1
+44,107,Major League Soccer,2023,919,LAFC,1
+44,107,Major League Soccer,2023,1938,Nashville SC,1
+44,107,Major League Soccer,2023,8070,Charlotte,1
+49,3,NWSL,2018,766,North Carolina Courage,13
+49,3,NWSL,2018,759,Washington Spirit,9
+49,3,NWSL,2018,767,Utah Royals,9
+49,3,NWSL,2018,764,Orlando Pride,8
+49,3,NWSL,2018,760,Seattle Reign,7
+49,3,NWSL,2018,761,Chicago Red Stars,7
+49,3,NWSL,2018,763,NJ/NY Gotham FC,7
+49,3,NWSL,2018,765,Portland Thorns,7
+49,3,NWSL,2018,762,Houston Dash,5
+49,107,NWSL,2023,760,Seattle Reign,25
+49,107,NWSL,2023,763,NJ/NY Gotham FC,25
+49,107,NWSL,2023,765,Portland Thorns,23
+49,107,NWSL,2023,766,North Carolina Courage,23
+49,107,NWSL,2023,9100,Angel City,23
+49,107,NWSL,2023,9101,San Diego Wave,23
+49,107,NWSL,2023,759,Washington Spirit,22
+49,107,NWSL,2023,761,Chicago Red Stars,22
+49,107,NWSL,2023,762,Houston Dash,22
+49,107,NWSL,2023,764,Orlando Pride,22
+49,107,NWSL,2023,5105,Racing Louisville FC,22
+49,107,NWSL,2023,5106,KC Current,22
+116,68,North American League,1977,488,Seattle Sounders,1
+116,68,North American League,1977,2735,NY Cosmos,1
+2,44,Premier League,2003/2004,1,Arsenal,38
+2,44,Premier League,2003/2004,22,Leicester City,2
+2,44,Premier League,2003/2004,24,Liverpool,2
+2,44,Premier League,2003/2004,25,Southampton,2
+2,44,Premier League,2003/2004,29,Everton,2
+2,44,Premier League,2003/2004,33,Chelsea,2
+2,44,Premier League,2003/2004,36,Manchester City,2
+2,44,Premier League,2003/2004,37,Newcastle United,2
+2,44,Premier League,2003/2004,38,Tottenham Hotspur,2
+2,44,Premier League,2003/2004,39,Manchester United,2
+2,44,Premier League,2003/2004,46,Wolverhampton Wanderers,2
+2,44,Premier League,2003/2004,47,Middlesbrough,2
+2,44,Premier League,2003/2004,54,Birmingham City,2
+2,44,Premier League,2003/2004,55,Fulham,2
+2,44,Premier League,2003/2004,59,Aston Villa,2
+2,44,Premier League,2003/2004,75,Charlton Athletic,2
+2,44,Premier League,2003/2004,98,Blackburn Rovers,2
+2,44,Premier League,2003/2004,101,Leeds United,2
+2,44,Premier League,2003/2004,105,Portsmouth,2
+2,44,Premier League,2003/2004,328,Bolton Wanderers,2
+2,27,Premier League,2015/2016,1,Arsenal,38
+2,27,Premier League,2015/2016,22,Leicester City,38
+2,27,Premier League,2015/2016,23,Watford,38
+2,27,Premier League,2015/2016,24,Liverpool,38
+2,27,Premier League,2015/2016,25,Southampton,38
+2,27,Premier League,2015/2016,26,Swansea City,38
+2,27,Premier League,2015/2016,27,West Bromwich Albion,38
+2,27,Premier League,2015/2016,28,AFC Bournemouth,38
+2,27,Premier League,2015/2016,29,Everton,38
+2,27,Premier League,2015/2016,30,Stoke City,38
+2,27,Premier League,2015/2016,31,Crystal Palace,38
+2,27,Premier League,2015/2016,33,Chelsea,38
+2,27,Premier League,2015/2016,36,Manchester City,38
+2,27,Premier League,2015/2016,37,Newcastle United,38
+2,27,Premier League,2015/2016,38,Tottenham Hotspur,38
+2,27,Premier League,2015/2016,39,Manchester United,38
+2,27,Premier League,2015/2016,40,West Ham United,38
+2,27,Premier League,2015/2016,41,Sunderland,38
+2,27,Premier League,2015/2016,56,Norwich City,38
+2,27,Premier League,2015/2016,59,Aston Villa,38
+12,86,Serie A,1986/1987,224,Juventus,1
+12,86,Serie A,1986/1987,227,Napoli,1
+12,27,Serie A,2015/2016,224,Juventus,38
+12,27,Serie A,2015/2016,226,Hellas Verona,38
+12,27,Serie A,2015/2016,227,Napoli,38
+12,27,Serie A,2015/2016,228,Atalanta,38
+12,27,Serie A,2015/2016,229,AS Roma,38
+12,27,Serie A,2015/2016,230,Udinese,38
+12,27,Serie A,2015/2016,231,Chievo,38
+12,27,Serie A,2015/2016,232,Sassuolo,38
+12,27,Serie A,2015/2016,233,Genoa,38
+12,27,Serie A,2015/2016,234,Sampdoria,38
+12,27,Serie A,2015/2016,236,Lazio,38
+12,27,Serie A,2015/2016,238,Inter Milan,38
+12,27,Serie A,2015/2016,239,Fiorentina,38
+12,27,Serie A,2015/2016,240,Bologna,38
+12,27,Serie A,2015/2016,241,Torino,38
+12,27,Serie A,2015/2016,243,AC Milan,38
+12,27,Serie A,2015/2016,290,Empoli,38
+12,27,Serie A,2015/2016,291,Frosinone,38
+12,27,Serie A,2015/2016,1683,Carpi,38
+12,27,Serie A,2015/2016,2256,Palermo,38
+131,281,Serie A Women,2023/2024,1076,Juventus W,26
+131,281,Serie A Women,2023/2024,1086,Fiorentina W,26
+131,281,Serie A Women,2023/2024,3144,FC Internazionale Milano W,26
+131,281,Serie A Women,2023/2024,3150,AC Milan W,26
+131,281,Serie A Women,2023/2024,3152,AS Roma W,26
+131,281,Serie A Women,2023/2024,3154,Sassuolo W,26
+131,281,Serie A Women,2023/2024,3155,Napoli W,26
+131,281,Serie A Women,2023/2024,6755,Pomigliano,26
+131,281,Serie A Women,2023/2024,6757,Sampdoria W,26
+131,281,Serie A Women,2023/2024,11558,Como W,26
+55,43,UEFA Euro,2020,768,England,7
+55,43,UEFA Euro,2020,914,Italy,7
+55,43,UEFA Euro,2020,772,Spain,6
+55,43,UEFA Euro,2020,776,Denmark,6
+55,43,UEFA Euro,2020,773,Switzerland,5
+55,43,UEFA Euro,2020,782,Belgium,5
+55,43,UEFA Euro,2020,911,Ukraine,5
+55,43,UEFA Euro,2020,912,Czech Republic,5
+55,43,UEFA Euro,2020,770,Germany,4
+55,43,UEFA Euro,2020,771,France,4
+55,43,UEFA Euro,2020,780,Portugal,4
+55,43,UEFA Euro,2020,785,Croatia,4
+55,43,UEFA Euro,2020,790,Sweden,4
+55,43,UEFA Euro,2020,907,Wales,4
+55,43,UEFA Euro,2020,915,Austria,4
+55,43,UEFA Euro,2020,941,Netherlands,4
+55,43,UEFA Euro,2020,789,Poland,3
+55,43,UEFA Euro,2020,796,Russia,3
+55,43,UEFA Euro,2020,908,Slovakia,3
+55,43,UEFA Euro,2020,909,Turkey,3
+55,43,UEFA Euro,2020,916,Hungary,3
+55,43,UEFA Euro,2020,942,Scotland,3
+55,43,UEFA Euro,2020,1835,Finland,3
+55,43,UEFA Euro,2020,2358,North Macedonia,3
+55,282,UEFA Euro,2024,768,England,7
+55,282,UEFA Euro,2024,772,Spain,7
+55,282,UEFA Euro,2024,771,France,6
+55,282,UEFA Euro,2024,941,Netherlands,6
+55,282,UEFA Euro,2024,770,Germany,5
+55,282,UEFA Euro,2024,773,Switzerland,5
+55,282,UEFA Euro,2024,780,Portugal,5
+55,282,UEFA Euro,2024,909,Turkey,5
+55,282,UEFA Euro,2024,776,Denmark,4
+55,282,UEFA Euro,2024,782,Belgium,4
+55,282,UEFA Euro,2024,905,Romania,4
+55,282,UEFA Euro,2024,908,Slovakia,4
+55,282,UEFA Euro,2024,914,Italy,4
+55,282,UEFA Euro,2024,915,Austria,4
+55,282,UEFA Euro,2024,944,Slovenia,4
+55,282,UEFA Euro,2024,2138,Georgia,4
+55,282,UEFA Euro,2024,785,Croatia,3
+55,282,UEFA Euro,2024,786,Serbia,3
+55,282,UEFA Euro,2024,789,Poland,3
+55,282,UEFA Euro,2024,906,Albania,3
+55,282,UEFA Euro,2024,911,Ukraine,3
+55,282,UEFA Euro,2024,912,Czech Republic,3
+55,282,UEFA Euro,2024,916,Hungary,3
+55,282,UEFA Euro,2024,942,Scotland,3
+35,75,UEFA Europa League,1988/1989,227,Napoli,3
+35,75,UEFA Europa League,1988/1989,169,Bayern Munich,1
+35,75,UEFA Europa League,1988/1989,174,VfB Stuttgart,1
+35,75,UEFA Europa League,1988/1989,1076,Juventus W,1
+53,106,UEFA Women's Euro,2022,857,Germany Women's,6
+53,106,UEFA Women's Euro,2022,865,England Women's,6
+53,106,UEFA Women's Euro,2022,858,Sweden Women's,5
+53,106,UEFA Women's Euro,2022,861,France Women's,5
+53,106,UEFA Women's Euro,2022,851,Netherlands Women's,4
+53,106,UEFA Women's Euro,2022,854,Belgium Women's,4
+53,106,UEFA Women's Euro,2022,859,Austria Women's,4
+53,106,UEFA Women's Euro,2022,863,Spain Women's,4
+53,106,UEFA Women's Euro,2022,852,Norway Women's,3
+53,106,UEFA Women's Euro,2022,853,Denmark Women's,3
+53,106,UEFA Women's Euro,2022,855,Italy Women's,3
+53,106,UEFA Women's Euro,2022,860,Switzerland Women's,3
+53,106,UEFA Women's Euro,2022,862,Iceland Women's,3
+53,106,UEFA Women's Euro,2022,864,Portugal Women's,3
+53,106,UEFA Women's Euro,2022,920,WNT Finland,3
+53,106,UEFA Women's Euro,2022,2457,Northern Ireland W,3
+53,315,UEFA Women's Euro,2025,863,Spain Women's,6
+53,315,UEFA Women's Euro,2025,865,England Women's,6
+53,315,UEFA Women's Euro,2025,855,Italy Women's,5
+53,315,UEFA Women's Euro,2025,857,Germany Women's,5
+53,315,UEFA Women's Euro,2025,852,Norway Women's,4
+53,315,UEFA Women's Euro,2025,858,Sweden Women's,4
+53,315,UEFA Women's Euro,2025,860,Switzerland Women's,4
+53,315,UEFA Women's Euro,2025,861,France Women's,4
+53,315,UEFA Women's Euro,2025,851,Netherlands Women's,3
+53,315,UEFA Women's Euro,2025,853,Denmark Women's,3
+53,315,UEFA Women's Euro,2025,854,Belgium Women's,3
+53,315,UEFA Women's Euro,2025,862,Iceland Women's,3
+53,315,UEFA Women's Euro,2025,864,Portugal Women's,3
+53,315,UEFA Women's Euro,2025,920,WNT Finland,3
+53,315,UEFA Women's Euro,2025,2456,Wales W,3
+53,315,UEFA Women's Euro,2025,29167,Poland Women's,3
+72,30,Women's World Cup,2019,851,Netherlands Women's,7
+72,30,Women's World Cup,2019,858,Sweden Women's,7
+72,30,Women's World Cup,2019,865,England Women's,7
+72,30,Women's World Cup,2019,1214,United States Women's,7
+72,30,Women's World Cup,2019,852,Norway Women's,5
+72,30,Women's World Cup,2019,855,Italy Women's,5
+72,30,Women's World Cup,2019,857,Germany Women's,5
+72,30,Women's World Cup,2019,861,France Women's,5
+72,30,Women's World Cup,2019,863,Spain Women's,4
+72,30,Women's World Cup,2019,1203,Brazil Women's,4
+72,30,Women's World Cup,2019,1205,Australia Women's,4
+72,30,Women's World Cup,2019,1206,Canada Women's,4
+72,30,Women's World Cup,2019,1207,China PR Women's,4
+72,30,Women's World Cup,2019,1208,Cameroon W,4
+72,30,Women's World Cup,2019,1210,Japan Women's,4
+72,30,Women's World Cup,2019,1213,Nigeria Women's,4
+72,30,Women's World Cup,2019,866,Scotland W,3
+72,30,Women's World Cup,2019,1107,Thailand W,3
+72,30,Women's World Cup,2019,1204,Argentina Women's,3
+72,30,Women's World Cup,2019,1209,Chile Women's,3
+72,30,Women's World Cup,2019,1211,Korea Republic Women's,3
+72,30,Women's World Cup,2019,1212,Jamaica Women's,3
+72,30,Women's World Cup,2019,1215,New Zealand Women's,3
+72,30,Women's World Cup,2019,1216,South Africa Women's,3
+72,107,Women's World Cup,2023,858,Sweden Women's,7
+72,107,Women's World Cup,2023,863,Spain Women's,7
+72,107,Women's World Cup,2023,865,England Women's,7
+72,107,Women's World Cup,2023,1205,Australia Women's,7
+72,107,Women's World Cup,2023,851,Netherlands Women's,5
+72,107,Women's World Cup,2023,861,France Women's,5
+72,107,Women's World Cup,2023,1210,Japan Women's,5
+72,107,Women's World Cup,2023,16802,Colombia Women's,5
+72,107,Women's World Cup,2023,852,Norway Women's,4
+72,107,Women's World Cup,2023,853,Denmark Women's,4
+72,107,Women's World Cup,2023,860,Switzerland Women's,4
+72,107,Women's World Cup,2023,1212,Jamaica Women's,4
+72,107,Women's World Cup,2023,1213,Nigeria Women's,4
+72,107,Women's World Cup,2023,1214,United States Women's,4
+72,107,Women's World Cup,2023,1216,South Africa Women's,4
+72,107,Women's World Cup,2023,2391,Morocco Women's,4
+72,107,Women's World Cup,2023,855,Italy Women's,3
+72,107,Women's World Cup,2023,857,Germany Women's,3
+72,107,Women's World Cup,2023,864,Portugal Women's,3
+72,107,Women's World Cup,2023,1106,Philippines Women's,3
+72,107,Women's World Cup,2023,1203,Brazil Women's,3
+72,107,Women's World Cup,2023,1204,Argentina Women's,3
+72,107,Women's World Cup,2023,1206,Canada Women's,3
+72,107,Women's World Cup,2023,1207,China PR Women's,3
+72,107,Women's World Cup,2023,1211,Korea Republic Women's,3
+72,107,Women's World Cup,2023,1215,New Zealand Women's,3
+72,107,Women's World Cup,2023,1832,Costa Rica Women's,3
+72,107,Women's World Cup,2023,2355,Haiti Women's,3
+72,107,Women's World Cup,2023,6045,Zambia W,3
+72,107,Women's World Cup,2023,16768,Republic of Ireland Women's,3
+72,107,Women's World Cup,2023,16769,Vietnam Women's,3
+72,107,Women's World Cup,2023,16803,Panama Women's,3
