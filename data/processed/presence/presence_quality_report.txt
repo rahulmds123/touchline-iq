@@ -1,8 +1,0 @@
-Matches requested: 525 | processed: 525 | failed: 0
-Substitution events: 3110 | adjustments: {'exit missing or late in lineup: cut at substitution': 3, 'arrival moved to event time (>2s)': 3}
-Team-matches: 1050 | peak players on pitch >11: 0 | <11: 0
-  first offenders (match_id, team_id) with >11: []
-Players on pitch at kick-off per team-match: {np.int64(11): 1050}
-Player-matches with a temporary absence (>1 interval): 272
-Sending-offs in events: 133 -> {'raw lineup: player still on pitch after card': 132, 'raw lineup interval ends at card (+-5s)': 1}
-Players cut short by a sending-off: 133

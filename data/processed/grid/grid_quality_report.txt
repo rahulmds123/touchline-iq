@@ -1,7 +1,0 @@
-Matches: 525 | team-matches: 1050 | grid rows: 100428
-Bins per period (min / median / max): 42 / 48.0 / 54
-Team-matches with no presence data: 0 []
-Final score from grid != official: 0 team-matches
-Bins with players_own > 11.01: 0 | NaN players: 0
-Bins where player counts differ (|diff| > 0.01): 7.19%
-Bins by score state at start (leading / level / trailing): 30133 / 40162 / 30133
