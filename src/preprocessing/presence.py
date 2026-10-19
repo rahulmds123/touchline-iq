@@ -6,9 +6,9 @@ at 45:00 in period 2, so every lineup time is converted using its period.
 """
 from __future__ import annotations
 
-import argparse
+import argparse #can change info from terminal 
 import json
-import logging
+import logging #keeps tabs
 from collections import Counter
 from pathlib import Path
 
@@ -21,8 +21,8 @@ SENDING_OFF = {"Red Card", "Second Yellow"}
 
 
 def clock_to_sec(s: str) -> float:
-    parts = s.split(":")
-    return int(parts[0]) * 60 + float(parts[1])
+    parts = s.split(":")#["45":"10"]
+    return int(parts[0]) * 60 + float(parts[1]) #the math
 
 
 def ts_to_sec(ts: str) -> float:
@@ -30,7 +30,7 @@ def ts_to_sec(ts: str) -> float:
     return int(h) * 3600 + int(m) * 60 + float(s)
 
 
-def period_lengths(events: list[dict]) -> dict[int, float]:
+def period_lengths(events: list[dict]) -> dict[int, float]:#[keys,values]
     lengths: dict[int, float] = {}
     for e in events:
         if e["type"]["name"] == "Half End" and e["period"] <= 4:
