@@ -3,4 +3,5 @@ __pycache__/
 data/raw/
 data/processed/
 outputs/
-.ipynb_checkpoints/.DS_Store
+.ipynb_checkpoints/
+.DS_Store
